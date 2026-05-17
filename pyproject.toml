@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "lab6-intelligent-search"
+version = "0.1.0"
+description = ""
+authors = ["Jermain Arrieta"]
+
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.14"
+networkx = "^3.6.1"
+matplotlib = "^3.10.9"
+fastapi = "^0.136.1"
+uvicorn = "^0.47.0"
+pydantic = "^2.13.4"
+pgmpy = "^1.1.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+[dependency-groups]
+dev = [
+    "pytest (>=9.0.3,<10.0.0)"
+]
